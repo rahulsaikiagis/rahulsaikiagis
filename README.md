@@ -46,24 +46,44 @@ My work and interests span GIS mapping, spatial data management, thematic cartog
 
 <div align="center">
 
-**GIS & Spatial Tools**
+### GIS & Spatial Tools
 
-[![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=esri&logoColor=white)](https://www.esri.com/en-us/arcgis/about-arcgis/overview)
-[![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)](https://qgis.org/)
-[![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/)
+<a href="https://www.esri.com/en-us/arcgis/about-arcgis/overview" title="ArcGIS">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/esri/esri-original.svg" alt="ArcGIS / Esri" width="58" height="58" />
+</a>&nbsp;&nbsp;&nbsp;
+<a href="https://qgis.org/" title="QGIS">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/qgis/qgis-original.svg" alt="QGIS" width="58" height="58" />
+</a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.blender.org/" title="Blender">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" alt="Blender" width="58" height="58" />
+</a>
 
-**Programming & Data**
+### Programming & Data
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+<a href="https://www.python.org/" title="Python">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="58" height="58" />
+</a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.postgresql.org/" title="PostgreSQL">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="58" height="58" />
+</a>&nbsp;&nbsp;&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="58" height="58" />
+</a>&nbsp;&nbsp;&nbsp;
+<a href="https://nodejs.org/" title="Node.js">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="58" height="58" />
+</a>
 
-**Design & Workflow**
+### Design & Development Workflow
 
-[![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)](https://www.adobe.com/products/photoshop.html)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
+<a href="https://www.adobe.com/products/photoshop.html" title="Adobe Photoshop">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="Adobe Photoshop" width="58" height="58" />
+</a>&nbsp;&nbsp;&nbsp;
+<a href="https://git-scm.com/" title="Git">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="58" height="58" />
+</a>&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/" title="GitHub">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="58" height="58" />
+</a>
 
 </div>
 
