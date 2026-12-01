@@ -98,20 +98,21 @@ My work and interests span GIS mapping, spatial data management, thematic cartog
 
 <div align="center">
 
-<!-- A single consolidated card avoids depending on several separate stats providers. -->
-<a href="https://gitshine.com/stats/rahulsaikiagis">
-  <img src="https://gitshine.com/card/rahulsaikiagis?theme=night" width="90%" alt="GitHub analytics for Rahul Saikia: contributions, streaks, stars and top languages" />
-</a>
+### Contribution Calendar
 
-<br/><br/>
+<img src="https://ghchart.rshah.org/0F766E/rahulsaikiagis" width="95%" alt="GitHub contribution calendar for Rahul Saikia" />
 
-<!-- Contribution calendar -->
-<img src="https://ghchart.rshah.org/0F766E/rahulsaikiagis" width="95%" alt="Rahul Saikia's GitHub contribution calendar" />
+<p>
+  <a href="https://github.com/rahulsaikiagis?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-Public%20Repositories-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore public repositories" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/rahulsaikiagis?tab=activity">
+    <img src="https://img.shields.io/badge/View-GitHub%20Activity-155E75?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub activity" />
+  </a>
+</p>
 
-<br/>
-
-<!-- Recent contribution activity -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahulsaikiagis&bg_color=0b1f33&color=e2e8f0&line=14b8a6&point=5eead4&area=true&hide_border=true&custom_title=Contribution%20Activity" width="95%" alt="GitHub contribution activity graph" />
+<sub>The contribution calendar is provided by ghchart. GitHub activity and repository links open your live profile data.</sub>
 
 </div>
 
@@ -119,9 +120,9 @@ My work and interests span GIS mapping, spatial data management, thematic cartog
 
 <div align="center">
 
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=rahulsaikiagis&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="95%" alt="GitHub profile trophies" />
-</a>
+[![GitHub followers](https://img.shields.io/github/followers/rahulsaikiagis?label=Followers&style=for-the-badge&logo=github&color=0F766E)](https://github.com/rahulsaikiagis?tab=followers)
+&nbsp;
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Frahulsaikiagis&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=155E75)](https://github.com/rahulsaikiagis?tab=repositories)
 
 </div>
 
